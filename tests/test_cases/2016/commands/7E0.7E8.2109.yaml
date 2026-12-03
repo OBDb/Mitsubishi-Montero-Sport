@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2109
+test_cases:
+- expected_values:
+    MONTERO_APS_CLOSED_LEARN: 32.52121
+  response: 7E8066109B34F0000
+- expected_values:
+    MONTERO_APS_CLOSED_LEARN: 32.65014
+  response: 7E8066109B3F80000
+- expected_values:
+    MONTERO_APS_CLOSED_LEARN: 34.23782
+  response: 7E8066109BC190000
+- expected_values:
+    MONTERO_APS_CLOSED_LEARN: 34.52316
+  response: 7E8066109BD8F0000

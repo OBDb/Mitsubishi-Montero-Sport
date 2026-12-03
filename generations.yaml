@@ -1,0 +1,12 @@
+references:
+  - "https://en.wikipedia.org/wiki/Mitsubishi_Pajero_Sport"
+
+generations:
+  - name: "Second Generation (PB/PC)"
+    start_year: 2008
+    end_year: 2015
+    description: "Body-on-frame SUV on the Triton's platform, sold as the Montero Sport in some markets, with the 2.5 L 4D56 and 3.2 L 4M41 diesels."
+  - name: "Third Generation (QE)"
+    start_year: 2015
+    end_year: null
+    description: "Body-on-frame SUV on the fifth-generation Triton's platform, with the 2.4 L 4N15 MIVEC diesel and an eight-speed automatic."

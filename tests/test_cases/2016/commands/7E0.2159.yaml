@@ -1,0 +1,11 @@
+command_id: 7E0.2159
+test_cases:
+- expected_values:
+    MONTERO_DPF_REGEN: 0
+  response: '7E8056159002100'
+- expected_values:
+    MONTERO_DPF_REGEN: 0
+  response: '7E8056159007100'
+- expected_values:
+    MONTERO_DPF_REGEN: 129
+  response: '7E8056159813100'

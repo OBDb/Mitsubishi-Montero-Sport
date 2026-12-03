@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2142
+test_cases:
+- expected_values:
+    MONTERO_SMALL_INJ_LEARN: 1
+  response: |-
+    7E81008614200000000
+    7E82100160000000000
+- expected_values:
+    MONTERO_SMALL_INJ_LEARN: 256
+  response: |-
+    7E81008614200000000
+    7E821FF160000000000
+- expected_values:
+    MONTERO_SMALL_INJ_LEARN: 4
+  response: |-
+    7E81008614200FB0454
+    7E82103160000000000
+- expected_values:
+    MONTERO_SMALL_INJ_LEARN: 2
+  response: |-
+    7E81008614200FF0330
+    7E82101160000000000
+- expected_values:
+    MONTERO_SMALL_INJ_LEARN: 3
+  response: |-
+    7E81008614201000298
+    7E82102160000000000
+- expected_values:
+    MONTERO_SMALL_INJ_LEARN: 3
+  response: |-
+    7E810086142011D02FF
+    7E82102160000000000

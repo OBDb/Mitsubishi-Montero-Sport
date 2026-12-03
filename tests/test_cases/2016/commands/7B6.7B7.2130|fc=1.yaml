@@ -1,0 +1,32 @@
+command_id: 7B6.7B7.2130|fc=1
+test_cases:
+- expected_values:
+    MONTERO_AWC_MILEAGE: 19891.4
+  response: |-
+    7B710096130A3940309
+    7B721020947A3940309
+- expected_values:
+    MONTERO_AWC_MILEAGE: 19891.4
+  response: |-
+    7B710096130A39F0309
+    7B721020947A39F0309
+- expected_values:
+    MONTERO_AWC_MILEAGE: 19891.4
+  response: |-
+    7B710096130A3A00309
+    7B721020947A3A00309
+- expected_values:
+    MONTERO_AWC_MILEAGE: 19891.4
+  response: |-
+    7B710096130A3FF0309
+    7B721020947A3FF0309
+- expected_values:
+    MONTERO_AWC_MILEAGE: 19891.4
+  response: |-
+    7B710096130A4000309
+    7B721020947A4000309
+- expected_values:
+    MONTERO_AWC_MILEAGE: 19891.4
+  response: |-
+    7B710096130A4400309
+    7B721020947A4400309

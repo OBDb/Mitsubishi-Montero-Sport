@@ -1,0 +1,42 @@
+command_id: 7E0.7E8.2102
+test_cases:
+- expected_values:
+    MONTERO_BP: 15.62085
+    MONTERO_MPI_ECT: 19
+    MONTERO_MPI_IAT: 13
+  response: 7E8076102353B5131CD
+- expected_values:
+    MONTERO_BP: 15.62085
+    MONTERO_MPI_ECT: 22
+    MONTERO_MPI_IAT: 13
+  response: 7E8076102353E5131CE
+- expected_values:
+    MONTERO_BP: 36.6415
+    MONTERO_MPI_ECT: 82
+    MONTERO_MPI_IAT: 21
+  response: 7E80761023D7ABE6ECE
+- expected_values:
+    MONTERO_BP: 32.3988
+    MONTERO_MPI_ECT: 85
+    MONTERO_MPI_IAT: 21
+  response: 7E80761023D7DA86BC3
+- expected_values:
+    MONTERO_BP: 24.6848
+    MONTERO_MPI_ECT: 93
+    MONTERO_MPI_IAT: 21
+  response: 7E80761023D85806DCA
+- expected_values:
+    MONTERO_BP: 9.83535
+    MONTERO_MPI_ECT: 85
+    MONTERO_MPI_IAT: 24
+  response: 7E8076102407D3360CC
+- expected_values:
+    MONTERO_BP: 14.6566
+    MONTERO_MPI_ECT: 80
+    MONTERO_MPI_IAT: 43
+  response: 7E807610253784C78CD
+- expected_values:
+    MONTERO_BP: 14.46375
+    MONTERO_MPI_ECT: 83
+    MONTERO_MPI_IAT: 49
+  response: 7E8076102597B4B6CCB

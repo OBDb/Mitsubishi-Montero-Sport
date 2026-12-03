@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2149
+test_cases:
+- expected_values:
+    MONTERO_FUEL_T: 11
+  response: '7E80761490000000033'
+- expected_values:
+    MONTERO_FUEL_T: 71
+  response: 7E8076149000000006F

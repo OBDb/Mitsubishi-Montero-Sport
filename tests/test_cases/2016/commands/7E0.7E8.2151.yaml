@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2151
+test_cases:
+- expected_values:
+    MONTERO_INJECTION_QTY: 0
+  response: '7E80761510000000000'
+- expected_values:
+    MONTERO_INJECTION_QTY: 2.5
+  response: '7E80761510523230065'
+- expected_values:
+    MONTERO_INJECTION_QTY: 25.5
+  response: 7E8076151336A000000
+- expected_values:
+    MONTERO_INJECTION_QTY: 44.5
+  response: '7E80761515900000076'
+- expected_values:
+    MONTERO_INJECTION_QTY: 87
+  response: 7E8076151AE00000000

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2147
+test_cases:
+- expected_values:
+    MONTERO_EGR_VALVE_DUTY: 0
+  response: '7E806614700000000'
+- expected_values:
+    MONTERO_EGR_VALVE_DUTY: 78.8322
+  response: 7E8066147CDC90000
+- expected_values:
+    MONTERO_EGR_VALVE_DUTY: 100
+  response: 7E8066147CDFF0000

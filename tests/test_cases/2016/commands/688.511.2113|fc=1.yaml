@@ -1,0 +1,26 @@
+command_id: 688.511.2113|fc=1
+test_cases:
+- expected_values:
+    MONTERO_AC_RPM: 0
+    MONTERO_AC_VSS: 0
+  response: '5110761130000000000'
+- expected_values:
+    MONTERO_AC_RPM: 3047
+    MONTERO_AC_VSS: 250
+  response: 5110761138B0BE71F87
+- expected_values:
+    MONTERO_AC_RPM: 1645
+    MONTERO_AC_VSS: 250
+  response: 5110761138E066D2EFF
+- expected_values:
+    MONTERO_AC_RPM: 2040
+    MONTERO_AC_VSS: 250
+  response: 5110761139607F83A79
+- expected_values:
+    MONTERO_AC_RPM: 1279
+    MONTERO_AC_VSS: 250
+  response: 5110761139804FF142A
+- expected_values:
+    MONTERO_AC_RPM: 656
+    MONTERO_AC_VSS: 0
+  response: 511076113C402900000

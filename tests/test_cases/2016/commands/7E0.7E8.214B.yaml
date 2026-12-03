@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.214B
+test_cases:
+- expected_values:
+    MONTERO_EP_P_C_O: 0
+    MONTERO_OE_PE_P_C: -10
+  response: 7E804614B7600
+- expected_values:
+    MONTERO_EP_P_C_O: 1.6
+    MONTERO_OE_PE_P_C: -6
+  response: 7E804614B7A10
+- expected_values:
+    MONTERO_EP_P_C_O: 1.4
+    MONTERO_OE_PE_P_C: 3
+  response: 7E804614B830E

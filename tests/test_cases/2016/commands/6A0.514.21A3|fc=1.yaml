@@ -1,0 +1,20 @@
+command_id: 6A0.514.21A3|fc=1
+test_cases:
+- expected_values:
+    MONTERO_FLI: 61
+  response: 5140561A300024D
+- expected_values:
+    MONTERO_FLI: 15
+  response: 5140561A300041F
+- expected_values:
+    MONTERO_FLI: 100
+  response: 5140561A301017F
+- expected_values:
+    MONTERO_FLI: 11
+  response: 5140561A314041B
+- expected_values:
+    MONTERO_FLI: 87
+  response: 5140561A3860067
+- expected_values:
+    MONTERO_FLI: 88
+  response: 5140561A3FF0068

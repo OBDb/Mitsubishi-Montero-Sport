@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.214C
+test_cases:
+- expected_values:
+    MONTERO_FUEL_RAIL_PRES: 0
+  response: 7E807614C0000008202
+- expected_values:
+    MONTERO_FUEL_RAIL_PRES: 435.12
+  response: 7E807614C0003008502
+- expected_values:
+    MONTERO_FUEL_RAIL_PRES: 4496.24
+  response: 7E807614C231F5C8202
+- expected_values:
+    MONTERO_FUEL_RAIL_PRES: 5076.4
+  response: 7E807614C2323488203
+- expected_values:
+    MONTERO_FUEL_RAIL_PRES: 19435.36
+  response: 7E807614C8586328202

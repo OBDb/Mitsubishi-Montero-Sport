@@ -1,0 +1,14 @@
+command_id: 6A0.514.21AD|fc=1
+test_cases:
+- expected_values:
+    MONTERO_ODO: 268032
+  response: 5140561AD001704
+- expected_values:
+    MONTERO_ODO: 269056
+  response: 5140561AD001B04
+- expected_values:
+    MONTERO_ODO: 268006
+  response: 5140561ADE61604
+- expected_values:
+    MONTERO_ODO: 268031
+  response: 5140561ADFF1604

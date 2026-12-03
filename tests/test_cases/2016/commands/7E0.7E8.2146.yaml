@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2146
+test_cases:
+- expected_values:
+    MONTERO_BAT_T: 22
+  response: 7E807614612003E7351
+- expected_values:
+    MONTERO_BAT_T: 52
+  response: 7E807614616005C7321
+- expected_values:
+    MONTERO_BAT_T: 24
+  response: '7E80761461700407509'
+- expected_values:
+    MONTERO_BAT_T: 14
+  response: 7E8076146180036759B
+- expected_values:
+    MONTERO_BAT_T: 20
+  response: 7E807614618003C75FD
+- expected_values:
+    MONTERO_BAT_T: 41
+  response: 7E80761461E00517722
+- expected_values:
+    MONTERO_BAT_T: 30
+  response: 7E80761465A00467075
+- expected_values:
+    MONTERO_BAT_T: 15
+  response: 7E807614664003777E5

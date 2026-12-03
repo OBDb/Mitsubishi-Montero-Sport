@@ -1,0 +1,18 @@
+command_id: 7E0.7E8.215B
+test_cases:
+- expected_values:
+    MONTERO_DPF_MAX_T_2: 1100
+    MONTERO_EXH_GAS_T_AFTER_DPF: 110
+  response: 7E807615B38383E9600
+- expected_values:
+    MONTERO_DPF_MAX_T_2: 1100
+    MONTERO_EXH_GAS_T_AFTER_DPF: 105
+  response: 7E807615B3B3B3D9600
+- expected_values:
+    MONTERO_DPF_MAX_T_2: 1100
+    MONTERO_EXH_GAS_T_AFTER_DPF: 520
+  response: 7E807615B8989909600
+- expected_values:
+    MONTERO_DPF_MAX_T_2: 1100
+    MONTERO_EXH_GAS_T_AFTER_DPF: 510
+  response: 7E807615B95958E9600
