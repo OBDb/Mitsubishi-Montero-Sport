@@ -1,0 +1,37 @@
+command_id: 784.785.2154|fc=1
+test_cases:
+- expected_values:
+    MONTERO_ODO_784: 268979.2
+  response: |-
+    7851009615414880029
+    785210BF510FFFFFFFF
+- expected_values:
+    MONTERO_ODO_784: 269030.4
+  response: |-
+    7851009615414880029
+    785210D1010FFFFFFFF
+- expected_values:
+    MONTERO_ODO_784: 269030.4
+  response: |-
+    7851009615414880029
+    785210D2F10FFFFFFFF
+- expected_values:
+    MONTERO_ODO_784: 269056
+  response: |-
+    7851009615414880029
+    785210E1F18FFFFFFFF
+- expected_values:
+    MONTERO_ODO_784: 269081.6
+  response: |-
+    7851009615414880029
+    785210FF110FFFFFFFF
+- expected_values:
+    MONTERO_ODO_784: 269107.2
+  response: |-
+    7851009615414880029
+    78521100210FFFFFFFF
+- expected_values:
+    MONTERO_ODO_784: 268979.2
+  response: |-
+    7851009615414890029
+    785210BF518FFFFFFFF
